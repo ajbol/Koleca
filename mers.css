@@ -1,0 +1,103 @@
+body {
+    
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f7f6;
+}
+
+.wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.section{
+color: wheat;
+}
+.sidebar .card {
+    width: 240px;
+    background-color: #fff;
+    border-right: 1px solid #e0e0e0;
+    padding: 20px;
+}
+
+.sidebar .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #4e73df;
+    margin-bottom: 30px;
+}
+
+.sidebar  {
+    color: #171d2c;
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 12px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+.sidebar li.active {
+    background-color: #f8f9fc;
+    color: #4e73df;
+    font-weight: bold;
+}
+
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(52, 42, 42, 0.05);
+}
+
+.card h3 {
+    margin: 0 0 10px;
+    font-size: 14px;
+    color: #363f83;
+}
+
+.card .value {
+    font-size: 24px;
+    font-weight: bold;
+    color: #3a3b45;
+}
+
+
+.activity-chart {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    min-height: 300px;
+}
+
+.chart-placeholder {
+    width: 100%;
+    height: 500px;
+    background: #8d98b7;
+    border: 2px dashed #3c51ca;
+    margin-top: 15px;
+}

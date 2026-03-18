@@ -1,0 +1,174 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+body{
+    
+background: #d8a4a0
+
+}
+header{
+    top: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 5px;
+    background: linear-gradient(-45deg,rgb(110, 220, 205),rgba(151, 92, 92, 0));
+    backdrop-filter: blur(10px);
+    box-shadow: 1px solid rgba(255, 255, 255, 0.2 );
+    padding-left: 200px;
+   
+}
+.logo{
+    width: 100px;
+    border-radius: 40%;
+    transition: all 0.3s ease-in-out;
+
+    &:hover{
+        box-shadow: 0px 0px 5px #ffff;
+
+    }
+     .form{
+        height: 30px;
+    }
+.koleca{
+  width: 100px;
+  height: 100px;
+  margin: 200px auto;
+  position: relative;
+}
+.koleca aside{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 6px solid cubic-bezier(0,3, 54, 6,
+  .63) infinite;
+  border-radius: 50%;
+}
+.koleca aside:nth-child(2){
+  animation-delay: 0.5s;
+}
+@keyframes ripple{
+  0%{
+    width: 0;
+    height: 0;
+    opacity: 0;
+  }
+  5.2{
+    width: 0;
+    height: 0;
+    opacity: ;
+  }
+  
+  100%{
+    width: 88px;
+    height: 88px;
+    opacity: 0;
+  }
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: serif;
+}
+h1{
+  font-size: 3.56rem;
+  color: #333;
+  -webkit-text-stroke:0.1vw black ;
+  text-transform: uppercase;
+  position: relative;
+
+}
+h1::before{
+  content:after(data-text);
+position: absolute;
+width: 0;
+height: 100%;
+color: red;
+left: 0;
+top: 0;
+-webkit-text-stroke:0vw #333
+overflow hidden;
+animation: ani 4s linear infinite;
+border-right: 3px solid #008979;
+
+}
+@keyframes ani{
+  0%, 10%, 100%{
+    width: 0;
+    text-shadow: 0 0 20px rgba (225, 255, 255, 0.);
+  }
+  50%,70%{
+    width: 100%;
+    text-shadow: 0 0 20px rgba(225, 255, 255,  03.56rem);
+  }
+}
+
+   main a{
+    border: 2px solid black;
+    border-radius: 10px;
+    color: rgb(72, 71, 68);
+    background-color: aquamarine;
+    padding: 5px;
+    width: 100px;
+    height: 50px;
+    cursor: pointer;
+    
+    
+    &:hover{
+        background-color: rgb(198, 176, 176);
+        color: green;
+        border: 1px solid rgb(162, 167, 89);
+        border: 10px;
+        padding: 5px;
+        justify-self: center;
+    }
+    .chekbox{
+        color: rgb(88, 100, 96);
+        
+    }
+   }
+   section{
+    
+    gap: 50px;
+   }
+  .image{
+    height: 500px;
+
+  }
+  .heder{
+    width: 100px;
+    height: 100px;
+  }
+  . {
+    width: 30px;
+    height: 40px;
+    text-align: center;
+    justify-content: center;
+    color: brown;
+  }
+  .btn{
+    color: white;
+    background: #000;
+    border: none;
+    outline: none;
+    padding: 15px 50px;
+    border-radius: 15px;
+cursor: pointer;
+font-weight: 600;
+border: 1px solid black;
+transform: all;
+
+
+  }
+  button{
+    color: black;
+    background: rgb(139, 190, 216);
+    width: 250px;
+    height: 20px;
+    
+
+  }

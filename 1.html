@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="/1.css">
+<body>
+    <article class="car-card">
+  <!-- Ссылка на всё объявление для доступности -->
+  <a href="/a/show/12345" class="car-card__link">
+    
+    <!-- Изображение автомобиля -->
+    <figure class="car-card__image">
+      <img src="car-photo.jpg" alt="Toyota Camry 2020 года, белый металлик">
+    </figure>
+
+    <div class="car-card__content">
+      <!-- Заголовок объявления (Марка, Модель, Год) -->
+      <header>
+        <h2 class="car-card__title">Toyota Camry</h2>
+        <p class="car-card__year">2020 г.</p>
+      </header>
+
+      <!-- Цена — ключевой элемент, выделяем жирным -->
+      <p class="car-card__price">14 500 000 ₸</p>
+
+      <!-- Краткие характеристики -->
+      <ul class="car-card__stats">
+        <li>2.5 л, бензин</li>
+        <li>АКПП</li>
+        <li>65 000 км</li>
+      </ul>
+
+      <!-- Местоположение и дата публикации -->
+      <footer class="car-card__footer">
+        <address class="car-card__city">Алматы</address>
+        <time datetime="2024-03-12">Сегодня</time>
+      </footer>
+    </div>
+  </a>
+</article>
+
+</body>
+</html>

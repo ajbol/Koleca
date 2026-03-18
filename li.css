@@ -1,0 +1,146 @@
+ 
+
+@media screen and (max-width: 1000px) {
+    .a-page-reviews__list {
+        grid-template-columns: 1fr;
+    }
+}
+.a-page-reviews__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+    grid-gap: 16px;
+    gap: 16px;
+}
+* :after, :before {
+    box-sizing: border-box;
+}
+user agent stylesheet
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+.offer {
+    color: var(--color-fg-default);
+    font-family: Open Sans, Golos Text Variable Subset, Arial, Helvetica, sans-serif;
+    padding: 0 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+body {
+    background-color: #fff;
+    color: #1c1819;
+    font-size: 1em;
+    min-width: 1000px;
+    padding: 0;
+}
+style attribute {
+    --scrollbarWidth: 15px;
+}
+:root {
+    --uib-shadow: 0 2px 4px 0 rgba(28, 24, 25, .1);
+    --uib-border-radius: 8px;
+    --uib-padding-block: 5px;
+    --uib-padding-inline: 16px;
+    --uib-font-size: 14px;
+}
+:root {
+    --required-mark-color: #f33;
+}
+:root {
+    --cs-icon: inherit;
+}
+:root {
+    --scrollbarWidth: 0;
+}
+:root {
+    --tippy-box-webview-vertical-padding: 8px;
+    --tippy-box-webview-horizontal-padding: 12px;
+}
+:root {
+    --required-mark-color: #f33;
+}
+:root {
+    --uib-shadow: 0 2px 4px 0 rgba(28, 24, 25, .1);
+    --uib-border-radius: 8px;
+    --uib-padding-block: 5px;
+    --uib-padding-inline: 16px;
+    --uib-font-size: 14px;
+}
+:root {
+    --uib-shadow: 0 2px 4px 0 rgba(28, 24, 25, .1);
+    --uib-border-radius: 8px;
+    --uib-padding-block: 5px;
+    --uib-padding-inline: 16px;
+    --uib-font-size: 14px;
+}
+:root {
+    --color-bg-page-primary: #fff;
+    --color-bg-page-secondary: #f3f6f8;
+    --color-bg-disabled: #f0f2f5;
+    --color-bg-surface-1: #fff;
+    --color-bg-surface-2: #f8fafb;
+    --color-bg-surface-3: #f3f6f8;
+    --color-bg-surface-inverse-1: #2b313d;
+    --color-bg-surface-inverse-2: #242933;
+    --color-bg-surface-inverse-3: #1d2129;
+    --color-fg-disabled: #a2aab8;
+    --color-fg-default: #242933;
+    --color-fg-soft: #6f7a8d;
+    --color-fg-muted: #808a9c;
+    --color-fg-inverse-default: #fff;
+    --color-fg-inverse-soft: #e1e5ed;
+    --color-fg-inverse-muted: #b2b8c6;
+    --color-stroke-neutral-default: rgba(80, 91, 113, .52);
+    --color-stroke-neutral-soft: rgba(80, 91, 113, .23);
+    --color-stroke-neutral-muted: rgba(80, 91, 113, .08);
+    --color-stroke-white: #fff;
+    --color-success-default: #19b526;
+    --color-success-soft: #30bd3c;
+    --color-success-muted: #5ecc68;
+    --color-success-hover: #17a623;
+    --color-success-pressed: #159620;
+    --color-success-on-success: #fff;
+    --color-success-container-default: #ddf4df;
+    --color-success-container-soft: #e8f8ea;
+    --color-success-container-muted: #f3fbf4;
+    --color-success-container-hover: #bae9be;
+    --color-success-container-pressed: #a3e1a8;
+    --color-success-on-container: #19b526;
+    --color-error-default: #fc2e2b;
+    --color-error-soft: #fd4341;
+    --color-error-muted: #fd6d6b;
+    --color-error-hover: #e32927;
+    --color-error-pressed: #c92522;
+    --color-error-on-error: #fff;
+    --color-error-container-default: #ffe0df;
+    --color-error-container-soft: #ffebea;
+    --color-error-container-muted: #fff4f4;
+    --color-error-container-hover: #ffc1c0;
+    --color-error-container-pressed: #feabaa;
+    --color-error-on-container: #fc2e2b;
+    --color-warning-default: #ff6e00;
+    --color-warning-soft: #ff7d1a;
+    --color-warning-muted: #ff9a4d;
+    --color-warning-hover: #e56300;
+    --color-warning-pressed: #cc5800;
+    --color-warning-on-warning: #fff;
+Show all properties (66 more)
+}
+
+
+
+
+* :after, :before {
+    box-sizing: border-box;
+}
+*, :after, :before {
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-display: fallback;
+    font-family: Open Sans;
+    font-style: normal;
+    font-weight: 300;
+    src: url(../fonts/OpenSans-Light.woff2) format("woff2"), url(../fonts/OpenSans-Light.woff) format("woff");
+}
